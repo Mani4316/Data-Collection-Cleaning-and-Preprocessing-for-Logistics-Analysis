@@ -1,0 +1,16 @@
+# Ignore Word Document files as requested
+*.docx
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
